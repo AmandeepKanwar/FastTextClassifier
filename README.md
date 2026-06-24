@@ -1,4 +1,4 @@
-# FastTextClassifier
+
 # FastText Issue Classifier
 
 ## Project Overview
