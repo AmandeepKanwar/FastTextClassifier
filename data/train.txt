@@ -1,0 +1,15 @@
+__label__Bug App crashes on login
+__label__Bug Screen freezes after update
+__label__Bug Login button not working
+
+__label__Payment Payment failed after checkout
+__label__Payment Refund not received
+__label__Payment Card transaction declined
+
+__label__Feature Add dark mode
+__label__Feature Add fingerprint login
+__label__Feature Add export to PDF
+
+__label__UI Button is not aligned
+__label__UI Text overlaps image
+__label__UI Font size is too small
